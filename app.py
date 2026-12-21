@@ -363,7 +363,7 @@ def room_page(room_name):
         pass
     else:
         success_fail_flash(False)
-        return render_template("/")
+        return redirect("/")
     session["custom_schedule_search_room"] = room.room_name
     current_time_single = current_time()
     # Identify which form is inputed

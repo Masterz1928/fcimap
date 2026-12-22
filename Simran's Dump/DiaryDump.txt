@@ -1,0 +1,29 @@
+-- Just gonna (Core) dump shit here and write out my reasoning/understanding as i go :P 
+
+Rn i think i found 2 issue that needs to be solved 
+So rn the idea is that ALL the possible rooms in the faculty must be updated in the db for it to be able to view
+Since I added for 2006 and it wasnt in the db hence why it kept breaking. but then i see potential issue like what 
+if its from 2001 to 2009 but then someone adds in 2010 and ppl click it. logically it will just consistenly show errors
+
+My solution - change the input to a form based instead of a textarea and let student just key in the data into the boxes etc
+which allows to better maintain the validation of classes. 
+-- update: Once i changed the db from the current one to a copy of the backups it actually worked lol so not needed 
+for this system xDD 
+
+second issue is that the icons arent loading and i cant find out why tf its >:( even ai oso dk ;-; 
+ok jap i think i found the issue - might be cuz the db isnt init with the actual ameneties row so it doesnt render in
+-- update: Same situation to the solution above, once changed the db it works 
+
+Discovery - current logic only handles one room at a time for the clic based input (so much shi in there gon take me awhile ;-;)
+leaving it as is - it works, just gonna enforce it somehow
+
+------------------------------------------------------------------------------------------------------------------------------
+For the schedule_input, the render + post causes each reload to reattempt to resubmit the POST while the html is 
+just there. A better option is to have redireict - allows reloads without a resubmission each time and triggering the 
+on cooldown (which is how it should be). So this will allow it to refresh cleanly and only show cooldown IF 
+the submit button is clicked
+
+
+
+
+

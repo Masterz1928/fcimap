@@ -467,9 +467,9 @@ def schedule_input():
         try:
             request.form["custom_schedule_search_room"]
             user_input_new_custom()
-
         except:
             pass
+        return redirect(url_for("schedule_input"))
     return render_template("schedule_input.html", ActivePage="schedule_input", current_time=current_time(), current_time_max=(current_time()+datetime.timedelta(weeks=4)))
 
 @app.route("/schedule_input/clic_add_tutorial/")

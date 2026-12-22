@@ -1,0 +1,11 @@
+
+
+1) no reset password when logining in (yes...the ager made me isntatnly forget my password) (2)
+2) UI quite outdate, can upgrade to make it clearer 
+3) there is a chatroom but unsure how it really works. but from waht i see i tihnk its just one general chat wihhc is....weird
+4) add in ameneties into the db (1) 
+5) pop ups a bit ugly (big and bulky) and doesnt really fade away + makes the whole UI move a bit
+
+# somehow it allows duplicate usernames?
+
+Currently doin - fixing the add classes function 

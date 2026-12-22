@@ -363,7 +363,7 @@ def room_page(room_name):
         pass
     else:
         success_fail_flash(False)
-        return render_template("/")
+        return redirect("/")
     session["custom_schedule_search_room"] = room.room_name
     current_time_single = current_time()
     # Identify which form is inputed
@@ -467,9 +467,9 @@ def schedule_input():
         try:
             request.form["custom_schedule_search_room"]
             user_input_new_custom()
-
         except:
             pass
+        return redirect(url_for("schedule_input"))
     return render_template("schedule_input.html", ActivePage="schedule_input", current_time=current_time(), current_time_max=(current_time()+datetime.timedelta(weeks=4)))
 
 @app.route("/schedule_input/clic_add_tutorial/")
